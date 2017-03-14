@@ -1,6 +1,6 @@
 Welcome to the testapploc wiki!
 
-It is just test application .
+It is just test application.
 
 # How to install.
 
@@ -32,17 +32,17 @@ It is just test application .
 
 # How to using.
 ## Web interface:
-1. testapp.loc/ - Looking students by the number of the course 
-   You should type number of course in courseID field and press button "Get Students" 
+1. testapp.loc/ - Looking students by the number of the course.
+   You should type number of course in the field 'Course ID' and press button "Get Students" 
 2. testapp.loc/courses
-   You can view a list of courses, create a unique course, edit course and view the course.
+   You can view a list of courses, create the unique course, edit course and view the course.
 3. testapp.loc/students
-   You can view a list of students, create unique student, edit student and view student.
+   You can view a list of students, create the unique student, edit student and view the student.
 4. testapp.loc/teachers
-   You can view a list of teachers, create unique teacher, edit teacher and view teacher.
+   You can view a list of teachers, create the unique teacher, edit teacher and view the teacher.
 
 ## API:
-1. testapp.loc/api/courses - you get json format all courses and related students.
+1. testapp.loc/api/courses - you get JSON format all courses and related students.
 
 >
 
@@ -85,7 +85,7 @@ It is just test application .
 
     ...............
 
-2. testapp.loc/api/courses/3 - you get json format course number 4 and all related students
+2. testapp.loc/api/courses/3 - you get JSON format course number 4 and all related students
 
 >
     {
